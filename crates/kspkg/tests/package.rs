@@ -6,7 +6,8 @@ use std::time::Duration;
 use kspkg::mount::{Mounted, Stack};
 use kspkg::{Change, Error, Package, PackageBuilder, Source, TABLE_BYTES, Tree, diff, extract, rearrange};
 
-const BUDGET: Duration = Duration::from_secs(60);
+/// No limit: the search takes the same steps everywhere, how long they take differs.
+const BUDGET: Duration = Duration::MAX;
 
 fn build(path: &Path, stack: &Stack, files: &[(&str, &[u8])]) -> kspkg::Built {
     let mut builder = PackageBuilder::default();

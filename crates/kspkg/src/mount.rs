@@ -430,7 +430,8 @@ mod tests {
         for owner in 1..=3 {
             let files: Vec<u64> =
                 stock.iter().skip(owner * 100).step_by(40_000).copied().chain([owner as u64]).collect();
-            let arranged = arrange(&stack, &files, files.len(), Duration::from_secs(60), || true);
+            // No time limit: the steps are the same everywhere, how long they take is not.
+            let arranged = arrange(&stack, &files, files.len(), Duration::MAX, || true);
             assert_eq!((arranged.contested, arranged.lost.len(), arranged.others_lost), (4, 0, 0));
             let all = arranged.table.iter().map(|place| match *place {
                 Place::File(file) => files[file as usize],
@@ -450,7 +451,9 @@ mod tests {
         let stock: Vec<u64> = (0..5000).map(|n| n * 7).collect();
         let stack = Stack { before: vec![table(&stock)], after: vec![table(&[70, 700])] };
         let mine = [70, 1400];
-        let arranged = arrange(&stack, &mine, 2, Duration::from_secs(4), || true);
+        // The other mod cannot be helped from here, so only the limit ends the search. The first
+        // round, which always runs to its end, is enough for the package's own file.
+        let arranged = arrange(&stack, &mine, 2, Duration::from_secs(1), || true);
         assert_eq!((arranged.contested, arranged.lost.len()), (1, 0));
     }
 
