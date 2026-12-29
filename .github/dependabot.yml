@@ -18,6 +18,10 @@ updates:
     directory: /app
     schedule:
       interval: monthly
+    # Moves only together with svelte-check.
+    ignore:
+      - dependency-name: typescript
+        update-types: [version-update:semver-major]
     groups:
       page:
         update-types: [minor, patch]
