@@ -1,0 +1,191 @@
+@import "@fontsource-variable/onest";
+@import "@fontsource-variable/jetbrains-mono";
+
+:root {
+  color-scheme: dark;
+
+  --bg: #000;
+  --raised: #0c0c0c;
+  --hover: #131313;
+  --active: #1a1a1a;
+  --line: #1f1f1f;
+  --line-strong: #2c2c2c;
+
+  --text: #ededed;
+  --dim: #a0a0a0;
+  --faint: #6b6b6b;
+
+  --accent: #6aa5ff;
+  --accent-bg: #0a1830;
+  --accent-line: #17305c;
+  --green: #8fb93e;
+  --red: #f0616d;
+  --amber: #e3b341;
+
+  --sans: "Onest Variable", "Segoe UI", "Yu Gothic UI", "Microsoft YaHei UI", sans-serif;
+  --mono: "JetBrains Mono Variable", Consolas, monospace;
+
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 400 13px/1.45 var(--sans);
+  font-feature-settings: "ss01", "tnum";
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  cursor: default;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: default;
+}
+
+button:disabled {
+  opacity: 0.4;
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+}
+
+::selection {
+  background: #264a80;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border: 3px solid transparent;
+  border-radius: 5px;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #444;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+.mono {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-variant-ligatures: none;
+}
+
+.selectable {
+  user-select: text;
+  cursor: text;
+}
+
+.ellipsis {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Square icon button, as in the title bar. */
+.icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  color: var(--dim);
+}
+
+.icon:hover:not(:disabled) {
+  background: var(--active);
+  color: var(--text);
+}
+
+.icon.on {
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+/* Pill button. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+  height: 28px;
+  padding: 0 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--raised);
+  white-space: nowrap;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--active);
+}
+
+.button.primary {
+  border-color: var(--accent-line);
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.button.primary:hover:not(:disabled) {
+  background: #0e2347;
+}
+
+.field {
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+  user-select: text;
+  cursor: text;
+}
+
+.field::placeholder {
+  color: var(--faint);
+}
+
+.field:focus {
+  border-color: var(--line-strong);
+  outline: none;
+}
+
+select.field {
+  cursor: default;
+}

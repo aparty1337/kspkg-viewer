@@ -1,0 +1,20 @@
+[package]
+name = "formats"
+description = "Decoders for the file formats inside Assetto Corsa EVO packages"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+bcdec_rs = "0.2"
+memchr.workspace = true
+png = "0.18"
+prost = "0.14"
+prost-types = "0.14"
+rayon.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+kspkg.workspace = true

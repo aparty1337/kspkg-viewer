@@ -1,0 +1,15 @@
+[package]
+name = "kspkg"
+description = "Reader and writer for Assetto Corsa EVO .kspkg packages"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+memchr.workspace = true
+rayon.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

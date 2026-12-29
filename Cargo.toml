@@ -1,0 +1,28 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "app/src-tauri"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/aparty1337/kspkg-viewer"
+
+[workspace.dependencies]
+kspkg = { path = "crates/kspkg" }
+formats = { path = "crates/formats" }
+memchr = "2.8"
+rayon = "1.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+# The layout search and the decoders are unusably slow without optimization.
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

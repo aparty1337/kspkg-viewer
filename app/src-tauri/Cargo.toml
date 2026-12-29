@@ -1,0 +1,29 @@
+[package]
+name = "kspkg-viewer"
+description = "Viewer and mod builder for Assetto Corsa EVO packages"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+formats.workspace = true
+known-folders = "1"
+kspkg.workspace = true
+rayon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+thiserror.workspace = true
+winreg = "0.56"
+
+[dev-dependencies]
+tempfile = "3"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
