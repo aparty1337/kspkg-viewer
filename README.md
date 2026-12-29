@@ -1,6 +1,6 @@
 <div align="center">
 
-# kspkg viewer
+<img src="docs/logo.svg" alt="kspkg viewer" width="378">
 
 **Open up Assetto Corsa EVO: browse its files, see its cars in 3D, build mods that actually load, and teach the game new languages.**
 

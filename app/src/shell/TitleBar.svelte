@@ -11,6 +11,7 @@
   import { app } from "../lib/app.svelte";
   import { baseName } from "../lib/files";
   import { t } from "../lib/i18n.svelte";
+  import Logo from "./Logo.svelte";
 
   const window = getCurrentWindow();
   const active = $derived(app.active);
@@ -20,13 +21,7 @@
 
 <header data-tauri-drag-region>
   <div class="brand" data-tauri-drag-region>
-    <svg viewBox="0 0 1024 1024" aria-hidden="true">
-      <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="72">
-        <path stroke="currentColor" d="M512 180 800 346v332L512 844 224 678V346z" />
-        <path stroke="var(--accent)" d="m224 346 288 166 288-166M512 512v332" />
-      </g>
-    </svg>
-    <span>kspkg viewer</span>
+    <Logo />
   </div>
 
   {#if active}
@@ -79,20 +74,9 @@
 
   .brand {
     display: flex;
-    align-items: center;
-    gap: 9px;
     width: 246px;
     flex: none;
-    font-weight: 500;
-  }
-
-  .brand svg {
-    width: 20px;
-    height: 20px;
-  }
-
-  .brand > * {
-    pointer-events: none;
+    padding-left: 6px;
   }
 
   .tab {

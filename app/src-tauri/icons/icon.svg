@@ -1,8 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <rect x="64" y="64" width="896" height="896" rx="208" fill="#000"/>
-  <rect x="72" y="72" width="880" height="880" rx="200" fill="none" stroke="#2c2c2c" stroke-width="16"/>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="56">
-    <path stroke="#ededed" d="M512 236 752 374v276L512 788 272 650V374z"/>
-    <path stroke="#6aa5ff" d="M272 374 512 512l240-138M512 512v276"/>
+  <defs>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#1a1f2b"/><stop offset="1" stop-color="#05060a"/></linearGradient>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#8fc0ff"/><stop offset="1" stop-color="#4b8bf5"/></linearGradient>
+  </defs>
+  <rect x="48" y="48" width="928" height="928" rx="212" fill="url(#tile)"/>
+  <rect x="55" y="55" width="914" height="914" rx="205" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="14"/>
+  <g fill-rule="evenodd" transform="translate(518 512) scale(1.32) translate(-728.5 -338.5)">
+    <path fill="#f4f6fa" d="M563 569V267C564 179 646 108 733 108C751 108 764 110 782 115L755 180C748 179 739 177 731 177C679 177 642 217 642 269C642 304 658 326 686 344L661 403L645 391V569Z"/>
+    <path fill="url(#blue)" d="M801 123C856 147 894 206 894 267C894 353 820 426 734 426C715 426 694 422 677 413ZM783 196L717 353C721 354 725 354 729 354C778 354 817 315 817 266C817 239 805 212 783 196Z"/>
   </g>
 </svg>

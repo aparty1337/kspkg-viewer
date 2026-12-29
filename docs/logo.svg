@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1514 580" width="378" height="145">
+  <style>
+    svg { fill: #111; fill-rule: evenodd }
+    @media (prefers-color-scheme: dark) { svg { fill: #ededed } }
+    mask path { fill: none; stroke: #fff; stroke-dasharray: 1 1.2; animation: draw cubic-bezier(.45, .05, .35, 1) backwards }
+    .left, .right { animation: join .55s .95s cubic-bezier(.25, 1.45, .45, 1) backwards }
+    .left { --from: translate(63px, -147px) }
+    .right { --from: translate(-63px, 147px) }
+    @keyframes draw { from { stroke-dashoffset: 1.05 } }
+    @keyframes join { from { transform: var(--from); opacity: 0 } 45% { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) { path { animation: none !important } }
+  </style>
+  <mask id="k" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1560" height="620"><path d="M41-5V426" pathLength="1" stroke-width="92" style="animation-delay:0s;animation-duration:0.2s"/></mask>
+  <path mask="url(#k)" d="M0 0H82V421H0Z"/>
+  <mask id="k-arm" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1560" height="620"><path d="M262 95C220 185 160 230 55 290" pathLength="1" stroke-width="135" style="animation-delay:0.12s;animation-duration:0.2s"/></mask>
+  <path mask="url(#k-arm)" d="M70 251L82 240C133 203 176 168 208 112H290C259 182 227 209 168 249L70 300Z"/>
+  <mask id="k-leg-s" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1560" height="620"><path d="M50 300C110 250 160 262 205 312C260 372 310 403 394 403C470 403 520 375 520 330C520 285 480 270 430 258C370 245 337 240 337 198C337 150 380 136 432 136C480 136 520 155 565 195" pathLength="1" stroke-width="118" style="animation-delay:0.24s;animation-duration:0.6s"/></mask>
+  <path mask="url(#k-leg-s)" d="M70 240H82V350C82 327 90 300 118 300C153 300 199 370 242 398C289 428 339 439 394 439C467 439 541 418 563 340V315C545 262 508 246 455 233C437 228 379 218 379 196C379 173 413 168 430 168C468 168 497 184 526 207L572 153C539 119 478 103 432 103C372 103 296 130 296 201C296 239 320 264 352 280C384 294 471 304 471 335C471 362 426 367 406 367C269 367 249 276 168 249Z"/>
+  <mask id="k2" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1560" height="620"><path d="M938-5V426" pathLength="1" stroke-width="92" style="animation-delay:0.3s;animation-duration:0.2s"/></mask>
+  <path mask="url(#k2)" d="M897 0H979V421H897Z"/>
+  <mask id="k2-arm" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1560" height="620"><path d="M1175 95C1120 185 1060 230 952 290" pathLength="1" stroke-width="135" style="animation-delay:0.42s;animation-duration:0.2s"/></mask>
+  <path mask="url(#k2-arm)" d="M967 251L979 240C1053 185 1061 190 1116 112H1203C1183 179 1124 221 1067 252L967 300Z"/>
+  <mask id="k2-leg-g" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1560" height="620"><path d="M948 300C1020 235 1060 290 1105 345C1140 390 1190 395 1250 380C1280 390 1300 391 1338 391C1408 391 1466 335 1466 267C1466 199 1410 143 1342 143C1274 143 1217 199 1217 267C1217 320 1240 360 1300 385" pathLength="1" stroke-width="118" style="animation-delay:0.54s;animation-duration:0.55s"/></mask>
+  <path mask="url(#k2-leg-g)" d="M967 240H979V350C978 328 983 300 1011 300C1037 300 1062 340 1077 358C1106 393 1139 424 1188 424C1214 424 1233 415 1255 401C1284 417 1304 425 1338 425C1376 425 1408 407 1433 378H1445V145H1433C1405 121 1377 109 1340 109C1251 109 1179 181 1179 270C1179 313 1191 321 1205 355C1171 353 1148 330 1128 305C1107 278 1100 266 1067 252ZM1428 266A86 88 0 1 0 1256 266A86 88 0 1 0 1428 266Z"/>
+  <mask id="g-tail" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1560" height="620"><path d="M1474 113V363C1474 480 1420 540 1318 540C1270 540 1220 525 1168 502" pathLength="1" stroke-width="118" style="animation-delay:0.86s;animation-duration:0.35s"/></mask>
+  <path mask="url(#g-tail)" d="M1434 119H1514V363C1514 492 1459 579 1320 579C1276 579 1221 567 1182 546V477H1237C1264 491 1292 500 1323 500C1402 500 1434 452 1434 378Z"/>
+  <path class="left" d="M563 569V267C564 179 646 108 733 108C751 108 764 110 782 115L755 180C748 179 739 177 731 177C679 177 642 217 642 269C642 304 658 326 686 344L661 403L645 391V569Z"/>
+  <path class="right" d="M801 123C856 147 894 206 894 267C894 353 820 426 734 426C715 426 694 422 677 413ZM783 196L717 353C721 354 725 354 729 354C778 354 817 315 817 266C817 239 805 212 783 196Z"/>
+</svg>
